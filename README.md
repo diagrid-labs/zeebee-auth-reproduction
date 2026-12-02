@@ -1,3 +1,6 @@
+> **Archived.** This repo is no longer maintained.
+> There is no replacement.
+
 # Zeebe OAuth token reuse (Dapr, Kubernetes)
 
 In this repro you run the Zeebe command output binding against mock OAuth and mock Zeebe gateways. The Camunda client on `daprd` caches OAuth tokens under `/camunda/credentials.yaml`; the OAuth mock counts `POST /token` so you can see reuse until `expires_in` (from `OAUTH_EXPIRES_IN_SECONDS`, 45s in `k8s/oauth-mock.yaml`) passes.
